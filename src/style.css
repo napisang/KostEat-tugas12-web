@@ -1,0 +1,416 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font-family: Arial, sans-serif;
+  color: #292929;
+  background: #faf7f2;
+  --accent: #ad4828;
+  --line: #dfd7cd;
+}
+button,
+input,
+select {
+  color: inherit;
+  font: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+}
+button,
+select {
+  cursor: pointer;
+}
+button,
+label,
+nav,
+.row,
+.icons,
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+button {
+  position: relative;
+  justify-content: center;
+  min-height: 38px;
+  font-weight: 600;
+}
+button:hover,
+.sort:hover {
+  color: var(--accent);
+}
+button:disabled {
+  opacity: 0.5;
+}
+header {
+  border-bottom: 1px solid var(--line);
+}
+main,
+nav {
+  width: min(1120px, 91%);
+  margin: auto;
+}
+nav {
+  height: 84px;
+}
+.brand {
+  font-size: 34px;
+  font-weight: 850;
+  letter-spacing: -1.8px;
+  color: var(--accent);
+}
+.location,
+.sort {
+  position: relative;
+  font-weight: 600;
+}
+.location {
+  border-left: 1px solid var(--line);
+  padding-left: 24px;
+  margin-left: 16px;
+}
+.location svg:first-child {
+  color: #c65d3b;
+}
+.location select,
+.sort select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+}
+label:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.icons {
+  margin-left: auto;
+  gap: 22px;
+}
+.icons b {
+  position: absolute;
+  top: -3px;
+  right: -9px;
+  border-radius: 18px;
+  background: var(--accent);
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2 {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+h1 {
+  font-size: clamp(32px, 4vw, 48px);
+  margin: 44px 0 6px;
+}
+p {
+  color: #605c59;
+  line-height: 1.6;
+  font-size: 18px;
+}
+.filters {
+  margin: 27px 0 42px;
+  gap: 18px;
+}
+.filters label,
+form input,
+dialog select {
+  border: 1px solid #d4c9bc;
+  background: #fffdfa;
+  padding: 0 18px;
+  height: 56px;
+  border-radius: 12px;
+}
+.filters label:first-child {
+  flex: 1;
+}
+.filters input,
+.filters select {
+  width: 100%;
+  outline: none;
+}
+.filters label:last-child {
+  width: 26%;
+  position: relative;
+  padding: 0;
+}
+.filters select {
+  appearance: none;
+  height: 100%;
+  padding: 0 18px;
+  font-weight: 600;
+}
+.filters label:last-child svg {
+  position: absolute;
+  right: 16px;
+  pointer-events: none;
+}
+.heading {
+  gap: 28px;
+}
+h2 {
+  font-size: 30px;
+  margin-right: auto;
+}
+.heading button,
+.sort {
+  font-size: 14px;
+}
+.heading button {
+  color: var(--accent);
+}
+small {
+  display: block;
+  font-size: 14px;
+  color: #605c59;
+  margin-top: 5px;
+  line-height: 1.45;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px 22px;
+  margin: 22px 0;
+}
+article {
+  position: relative;
+}
+.food {
+  width: 100%;
+  display: block;
+  text-align: left;
+  font-weight: 400;
+}
+img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.72;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.food span {
+  display: block;
+  padding: 13px 2px 0;
+}
+.food strong {
+  font-size: 21px;
+  letter-spacing: -0.03em;
+}
+em {
+  display: block;
+  margin-top: 7px;
+  font-style: normal;
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--accent);
+}
+.plus {
+  position: absolute;
+  right: 4px;
+  bottom: 0;
+  color: var(--accent);
+  width: 36px;
+  min-height: 36px;
+  border: 1.6px solid;
+  border-radius: 50%;
+}
+.plus:hover,
+.primary,
+.primary:hover {
+  background: var(--accent);
+  color: white;
+}
+.more,
+.primary {
+  border: 1px solid var(--accent);
+  margin: 22px auto 8px;
+  padding: 12px 18px;
+  border-radius: 12px;
+}
+footer {
+  margin: 45px 0 22px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: #645c55;
+}
+dialog {
+  background: #faf7f2;
+  color: inherit;
+  width: min(440px, 94vw);
+  padding: 0;
+  border: none;
+  border-radius: 18px;
+  max-height: 90dvh;
+}
+dialog::backdrop {
+  background: #24191273;
+}
+section {
+  padding: 24px;
+}
+dialog h2 {
+  font-size: 24px;
+}
+dialog img,
+dialog h3,
+dialog p,
+dialog small,
+dialog label,
+form input {
+  margin: 14px 0;
+}
+dialog p {
+  font-size: 15px;
+}
+dialog select {
+  height: 42px;
+}
+dialog input,
+.primary {
+  width: 100%;
+}
+.line {
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+  width: 100%;
+  justify-content: start;
+  text-align: left;
+}
+.line div {
+  margin-right: auto;
+}
+form input {
+  display: block;
+}
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .filters label:last-child {
+    width: 220px;
+  }
+}
+@media (max-width: 650px) {
+  nav {
+    height: 66px;
+    gap: 5px;
+  }
+  .brand {
+    font-size: 25px;
+  }
+  .location {
+    padding: 0;
+    margin-left: 5px;
+    border: none;
+    font-size: 12px;
+    gap: 3px;
+  }
+  .icons {
+    gap: 10px;
+  }
+  .icons svg,
+  .location svg {
+    width: 18px;
+  }
+  h1 {
+    margin-top: 26px;
+    font-size: 30px;
+  }
+  p {
+    font-size: 14px;
+  }
+  .filters {
+    display: grid;
+    gap: 9px;
+    margin: 18px 0 25px;
+  }
+  .filters label,
+  .filters label:last-child {
+    width: 100%;
+    height: 46px;
+    font-size: 14px;
+  }
+  .heading {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  .heading button,
+  .sort {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .grid {
+    display: block;
+    margin: 4px 0;
+  }
+  article {
+    border-bottom: 1px solid var(--line);
+    padding: 17px 0;
+  }
+  .food {
+    display: flex;
+    justify-content: start;
+    gap: 12px;
+  }
+  .food img {
+    width: 26%;
+    aspect-ratio: 1;
+    border-radius: 11px;
+  }
+  .food span {
+    padding: 0;
+  }
+  .food strong,
+  em {
+    font-size: 16px;
+  }
+  .food strong {
+    display: block;
+    padding-right: 24px;
+  }
+  small {
+    font-size: 12px;
+    margin-top: 3px;
+  }
+  .food small {
+    font-size: 11px;
+  }
+  .plus {
+    width: 31px;
+    min-height: 31px;
+    right: 0;
+    bottom: 14px;
+  }
+}
+@media (max-width: 370px) {
+  .location svg:first-child {
+    display: none;
+  }
+  .icons {
+    gap: 6px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .food small {
+    font-size: 10px;
+  }
+  .heading {
+    gap: 6px;
+  }
+}
